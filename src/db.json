@@ -1,0 +1,342 @@
+{
+  "teachers": [
+    {
+      "id": "1",
+      "name": "nilangi",
+      "email": "nilangi@gmail.com",
+      "password": "123",
+      "courses": [
+        {
+          "id": "d5b6",
+          "name": "reactJS",
+          "code": "1"
+        },
+        {
+          "id": "1551",
+          "name": "java",
+          "code": "4"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "rahul",
+      "email": "rahul@gmail.com",
+      "password": "123",
+      "courses": [
+        {
+          "id": "58e2",
+          "name": "angular",
+          "code": "2"
+        },
+        {
+          "id": "ae45",
+          "name": "node",
+          "code": "3"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "priya",
+      "email": "priya@gmail.com",
+      "password": "123",
+      "courses": [
+        {
+          "id": "d5b6",
+          "name": "reactJS",
+          "code": "1"
+        },
+        {
+          "id": "58e2",
+          "name": "angular",
+          "code": "2"
+        },
+        {
+          "id": "ae45",
+          "name": "node",
+          "code": "3"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "archana",
+      "email": "archana@gmail.com",
+      "password": "123",
+      "courses": [
+        {
+          "id": "ae45",
+          "name": "node",
+          "code": "3"
+        },
+        {
+          "id": "1551",
+          "name": "java",
+          "code": "4"
+        }
+      ]
+    }
+  ],
+  "students": [
+    {
+      "name": "rashi",
+      "email": "rashi@gmail.com",
+      "courses": [
+        "reactJS",
+        "angular"
+      ],
+      "id": "372b"
+    },
+    {
+      "name": "neha",
+      "email": "neha@gmail.com",
+      "courses": [
+        "angular",
+        "java"
+      ],
+      "id": "9729"
+    },
+    {
+      "id": "0245",
+      "name": "vedant",
+      "email": "vedant@gmail.com",
+      "password": "123",
+      "courses": [
+        "node",
+        "angular"
+      ]
+    },
+    {
+      "id": "d667",
+      "name": "anand",
+      "email": "anand@gmail.com",
+      "password": "123",
+      "courses": [
+        "reactJS",
+        "angular"
+      ]
+    },
+    {
+      "id": "5147",
+      "name": "shree",
+      "email": "shree@gmail.com",
+      "password": "123",
+      "courses": [
+        "reactJS",
+        "angular"
+      ]
+    },
+    {
+      "name": "ram",
+      "email": "ram@gmail.com",
+      "courses": [
+        "reactJS"
+      ],
+      "id": "f94a"
+    },
+    {
+      "id": "a530",
+      "name": "swanand",
+      "email": "swanand@gmail.com",
+      "password": "123",
+      "courses": [
+        "node",
+        "java"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": "d5b6",
+      "name": "reactJS",
+      "code": "1",
+      "description": "react js"
+    },
+    {
+      "id": "58e2",
+      "name": "angular",
+      "code": "2",
+      "description": "angular"
+    },
+    {
+      "id": "ae45",
+      "name": "node",
+      "code": "3",
+      "description": "node"
+    },
+    {
+      "id": "1551",
+      "name": "java",
+      "code": "4",
+      "description": "java"
+    },
+    {
+      "id": "4aa9",
+      "name": "express",
+      "code": "5",
+      "description": "express"
+    }
+  ],
+  "announcements": [
+    {
+      "id": "3cf8",
+      "title": "celebration",
+      "content": "holi celebration"
+    },
+    {
+      "id": "56b6",
+      "title": "diwali festival",
+      "content": "diwali festival"
+    },
+    {
+      "id": "f011",
+      "title": "hello",
+      "content": "hello priya\n"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "657b",
+      "courseId": "d5b6",
+      "date": "2025-04-23",
+      "studentId": "372b",
+      "status": "present",
+      "teacherId": "1",
+      "name": "rashi"
+    },
+    {
+      "id": "57ed",
+      "courseId": "d5b6",
+      "date": "2025-04-23",
+      "studentId": "d667",
+      "status": "present",
+      "teacherId": "1",
+      "name": "anand"
+    },
+    {
+      "id": "dc03",
+      "courseId": "d5b6",
+      "date": "2025-04-24",
+      "studentId": "372b",
+      "status": "present",
+      "teacherId": "1",
+      "name": "rashi"
+    },
+    {
+      "id": "b65f",
+      "courseId": "d5b6",
+      "date": "2025-04-24",
+      "studentId": "d667",
+      "status": "absent",
+      "teacherId": "1",
+      "name": "anand"
+    },
+    {
+      "id": "4a74",
+      "courseId": "d5b6",
+      "date": "2025-05-15",
+      "studentId": "5147",
+      "status": "absent",
+      "teacherId": "1",
+      "name": "shree"
+    },
+    {
+      "id": "5644",
+      "courseId": "d5b6",
+      "date": "2025-05-15",
+      "studentId": "372b",
+      "status": "present",
+      "teacherId": "1",
+      "name": "rashi"
+    },
+    {
+      "id": "23f8",
+      "courseId": "d5b6",
+      "date": "2025-05-15",
+      "studentId": "d667",
+      "status": "present",
+      "teacherId": "1",
+      "name": "anand"
+    },
+    {
+      "id": "a0fd",
+      "courseId": "d5b6",
+      "date": "2025-05-15",
+      "studentId": "f94a",
+      "status": "present",
+      "teacherId": "1",
+      "name": "ram"
+    },
+    {
+      "id": "b45f",
+      "courseId": "d5b6",
+      "date": "2025-05-27",
+      "studentId": "5147",
+      "status": "present",
+      "teacherId": "1",
+      "name": "shree"
+    },
+    {
+      "id": "bf37",
+      "courseId": "d5b6",
+      "date": "2025-05-27",
+      "studentId": "372b",
+      "status": "absent",
+      "teacherId": "1",
+      "name": "rashi"
+    },
+    {
+      "id": "b01c",
+      "courseId": "d5b6",
+      "date": "2025-05-27",
+      "studentId": "d667",
+      "status": "present",
+      "teacherId": "1",
+      "name": "anand"
+    },
+    {
+      "id": "d378",
+      "courseId": "d5b6",
+      "date": "2025-05-27",
+      "studentId": "f94a",
+      "status": "present",
+      "teacherId": "1",
+      "name": "ram"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "38a4",
+      "courseId": "58e2",
+      "title": "angular",
+      "description": "angular basic",
+      "dueDate": "2025-04-24",
+      "teacherId": "3"
+    },
+    {
+      "id": "cdcc",
+      "courseId": "ae45",
+      "title": "node",
+      "description": "node",
+      "dueDate": "2025-04-25",
+      "teacherId": "3"
+    },
+    {
+      "id": "84ec",
+      "courseId": "d5b6",
+      "title": "react functions",
+      "description": "react function",
+      "dueDate": "2025-05-17",
+      "teacherId": "1"
+    },
+    {
+      "id": "2521",
+      "courseId": "d5b6",
+      "title": "new ",
+      "description": "new assignment",
+      "dueDate": "2025-05-27",
+      "teacherId": "1"
+    }
+  ]
+}
