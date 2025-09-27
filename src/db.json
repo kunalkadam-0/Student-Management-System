@@ -76,6 +76,24 @@
           "code": "4"
         }
       ]
+    },
+    {
+      "id": 123,
+      "name": "sai",
+      "email": "sai@gmail.com",
+      "password": "sai123",
+      "courses": [
+        {
+          "id": "ae45",
+          "name": "node",
+          "code": "3"
+        },
+        {
+          "id": "1551",
+          "name": "java",
+          "code": "4"
+        }
+      ]
     }
   ],
   "students": [
